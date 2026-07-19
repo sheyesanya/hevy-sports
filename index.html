@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>HEVY SPORTS | Global Athlete Representation</title>
+<meta name="description" content="Hevy Sports is the global booking and management agency division of Hevy Global, representing elite athletes across major sports.">
+<link rel="icon" type="image/png" href="assets/images/favicon.png">
+<link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-low": "#1a1c1b",
+                    "tertiary-fixed": "#ffdad6",
+                    "primary-container": "#0f3d2e",
+                    "inverse-surface": "#e2e3e0",
+                    "surface": "#111412",
+                    "primary": "#a2d1bb",
+                    "tertiary-container": "#542a26",
+                    "on-surface": "#e2e3e0",
+                    "secondary-fixed-dim": "#c6c6c7",
+                    "on-error": "#690005",
+                    "on-primary-fixed-variant": "#234f3f",
+                    "secondary-fixed": "#e2e2e2",
+                    "secondary": "#c6c6c7",
+                    "error-container": "#93000a",
+                    "on-tertiary-container": "#cc908a",
+                    "background": "#111412",
+                    "primary-fixed": "#beedd7",
+                    "on-primary": "#073829",
+                    "secondary-container": "#454747",
+                    "on-tertiary-fixed-variant": "#683a36",
+                    "on-secondary-container": "#b4b5b5",
+                    "surface-container-lowest": "#0c0f0d",
+                    "on-secondary-fixed": "#1a1c1c",
+                    "surface-tint": "#a2d1bb",
+                    "outline": "#8a938d",
+                    "surface-bright": "#373a38",
+                    "tertiary": "#f7b7b0",
+                    "on-primary-fixed": "#002116",
+                    "surface-container-highest": "#333534",
+                    "primary-fixed-dim": "#a2d1bb",
+                    "on-tertiary": "#4d2521",
+                    "inverse-on-surface": "#2f312f",
+                    "surface-container-high": "#282a29",
+                    "surface-container": "#1e201f",
+                    "on-surface-variant": "#c0c8c3",
+                    "on-primary-container": "#7ba894",
+                    "tertiary-fixed-dim": "#f7b7b0",
+                    "on-secondary-fixed-variant": "#454747",
+                    "surface-dim": "#111412",
+                    "surface-variant": "#333534",
+                    "error": "#ffb4ab",
+                    "outline-variant": "#414944",
+                    "on-error-container": "#ffdad6",
+                    "on-tertiary-fixed": "#34100d",
+                    "on-background": "#e2e3e0",
+                    "on-secondary": "#2f3131",
+                    "inverse-primary": "#3b6756"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "md": "24px",
+                    "xl": "80px",
+                    "sm": "12px",
+                    "base": "8px",
+                    "xs": "4px",
+                    "lg": "48px",
+                    "gutter": "24px",
+                    "margin": "32px"
+            },
+            "fontFamily": {
+                    "label-lg": ["IBM Plex Sans"],
+                    "label-md": ["IBM Plex Sans"],
+                    "display-mobile": ["IBM Plex Sans"],
+                    "headline-md": ["IBM Plex Sans"],
+                    "display-lg": ["IBM Plex Sans"],
+                    "headline-lg": ["IBM Plex Sans"],
+                    "body-md": ["IBM Plex Sans"],
+                    "body-lg": ["IBM Plex Sans"],
+                    "display-md": ["IBM Plex Sans"]
+            },
+            "fontSize": {
+                    "label-lg": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "label-md": ["12px", {"lineHeight": "1.2", "fontWeight": "500"}],
+                    "display-mobile": ["40px", {"lineHeight": "1.1", "fontWeight": "700"}],
+                    "headline-md": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                    "display-lg": ["72px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-lg": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "display-md": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            background-color: #111412;
+            color: #e2e3e0;
+            font-family: 'IBM Plex Sans', sans-serif;
+            overflow-x: hidden;
+        }
+        .material-symbols-outlined {
+            font-family: 'Material Symbols Outlined';
+            font-weight: normal;
+            font-style: normal;
+            display: inline-block;
+            line-height: 1;
+            white-space: nowrap;
+            word-wrap: normal;
+            direction: ltr;
+            -webkit-font-feature-settings: 'liga';
+            -webkit-font-smoothing: antialiased;
+        }
+        #mobile-nav { display: none; }
+        #mobile-nav.open { display: flex; }
+        .noir-scrim {
+            background: linear-gradient(to right, rgba(5, 5, 5, 0.95) 0%, rgba(15, 61, 46, 0.6) 100%);
+        }
+        .ghost-border {
+            border: 1px solid rgba(255, 255, 255, 0.12);
+        }
+        .forest-card {
+            background-color: rgba(15, 61, 46, 0.15);
+            backdrop-filter: blur(8px);
+        }
+        .forest-card:hover {
+            background-color: rgba(15, 61, 46, 0.25);
+            transition: all 0.3s ease-in-out;
+        }
+        .active-nav-line {
+            position: relative;
+        }
+        .active-nav-line::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background-color: #a2d1bb;
+        }
+    </style>
+</head>
+<body class="dark selection:bg-primary-container selection:text-primary">
+<!-- Masthead: Hevy Global brand switcher -->
+<div class="w-full bg-[#0c0f0d] border-b border-white/10">
+<div class="max-w-7xl mx-auto px-margin h-10 flex items-center justify-between text-[11px] uppercase tracking-widest">
+<a href="https://hevyglobal.com" class="text-white/70 hover:text-white transition-colors font-bold">Hevy Global</a>
+<div class="flex gap-4">
+<a href="https://live.hevyglobal.com" class="text-white/50 hover:text-white transition-colors">Live</a>
+<a href="https://sounds.hevyglobal.com" class="text-white/50 hover:text-white transition-colors">Sounds</a>
+<a href="https://hub.hevyglobal.com" class="text-white/50 hover:text-white transition-colors">Hub</a>
+<a href="https://conference.hevyglobal.com" class="text-white/50 hover:text-white transition-colors">Conference</a>
+<a href="https://modulusmedia.org" class="text-white/50 hover:text-white transition-colors">Modulus Media</a>
+</div>
+</div>
+</div>
+<!-- TopAppBar -->
+<header class="sticky top-0 z-50 flex justify-between items-center w-full px-margin py-base max-w-7xl mx-auto bg-surface dark:bg-surface border-b border-on-surface/10">
+<div class="flex items-center gap-base">
+<span class="font-headline-md text-headline-md font-bold text-on-surface dark:text-on-surface tracking-tighter">HEVY SPORTS</span>
+</div>
+<nav class="hidden md:flex items-center gap-lg">
+<a class="text-primary dark:text-primary font-bold border-b-2 border-primary font-label-lg text-label-lg py-xs" href="#roster">Roster</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary transition-colors duration-200 font-label-lg text-label-lg py-xs" href="#roster">Services</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary transition-colors duration-200 font-label-lg text-label-lg py-xs" href="mailto:booking@sports.hevyglobal.com">Book Talent</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary transition-colors duration-200 font-label-lg text-label-lg py-xs" href="#news">News</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary transition-colors duration-200 font-label-lg text-label-lg py-xs" href="mailto:hello@sports.hevyglobal.com">Contact</a>
+</nav>
+<div class="flex items-center gap-md">
+<a href="mailto:booking@sports.hevyglobal.com" class="hidden md:block bg-primary-container text-primary px-md py-xs rounded-lg font-label-lg text-label-lg active:scale-95 transition-transform ghost-border">
+                Book Talent
+            </a>
+<div class="w-10 h-10 rounded-full overflow-hidden border border-white/20">
+<img class="w-full h-full object-cover" data-alt="A professional headshot of a sports executive in a dark tailored suit, high-contrast lighting, studio setting with a charcoal background, embodying corporate authority and institutional prestige." src="assets/images/a-professional-headshot-of.jpg"/>
+</div>
+<button id="mobile-nav-toggle" class="md:hidden text-white p-2" aria-label="Open menu" aria-expanded="false">
+<span class="material-symbols-outlined text-[28px]">menu</span>
+</button>
+</div>
+</header>
+<div id="mobile-nav" class="md:hidden flex-col gap-md px-margin py-md bg-surface border-b border-white/10">
+<a href="#roster" class="text-white font-label-md text-label-md py-2">Roster</a>
+<a href="#news" class="text-white font-label-md text-label-md py-2">News</a>
+<a href="mailto:hello@sports.hevyglobal.com" class="text-white font-label-md text-label-md py-2">Contact</a>
+<a href="mailto:booking@sports.hevyglobal.com" class="text-white font-label-md text-label-md py-2">Book Talent</a>
+</div>
+<main>
+<!-- Hero Section -->
+<section class="relative min-h-[921px] flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<div class="absolute inset-0 noir-scrim z-10"></div>
+<img class="w-full h-full object-cover" data-alt="A high-fidelity action photograph of a sprinter mid-stride, muscles tensed, captured at a low angle with dramatic stadium lighting. The background is dark and moody with deep forest green hues and atmospheric smoke, conveying high-stakes professional athleticism." src="assets/images/a-high-fidelity-action-photograph.jpg"/>
+</div>
+<div class="relative z-20 max-w-7xl mx-auto px-margin w-full">
+<div class="max-w-3xl space-y-md">
+<h1 class="font-display-lg text-display-lg text-white leading-tight">
+                        Global Representation for the World's Leading Sports Talent
+                    </h1>
+<div class="flex flex-wrap gap-md pt-base">
+<a href="mailto:booking@sports.hevyglobal.com" class="bg-white text-surface px-lg py-md rounded-lg font-label-lg text-label-lg hover:bg-on-surface-variant transition-colors active:scale-95 inline-block">
+                            Book Talent
+                        </a>
+<a href="#roster" class="border border-white/30 text-white px-lg py-md rounded-lg font-label-lg text-label-lg hover:bg-white/10 transition-colors active:scale-95 inline-block">
+                            View Our Roster
+                        </a>
+</div>
+</div>
+</div>
+<!-- Stat Strip -->
+<div class="absolute bottom-0 left-0 w-full bg-surface-container-lowest/80 backdrop-blur-md py-md border-t border-white/5">
+<div class="max-w-7xl mx-auto px-margin flex justify-between items-center text-on-surface-variant font-label-md text-label-md tracking-widest uppercase">
+<span>150+ athletes represented</span>
+<span class="w-1.5 h-1.5 rounded-full bg-primary/40"></span>
+<span>25+ sports</span>
+<span class="w-1.5 h-1.5 rounded-full bg-primary/40"></span>
+<span>Global reach</span>
+</div>
+</div>
+</section>
+<!-- Roster Categories -->
+<section id="roster" class="py-xl max-w-7xl mx-auto px-margin">
+<div class="mb-lg space-y-xs">
+<span class="text-primary font-label-lg text-label-lg tracking-[0.2em] uppercase">Disciplines</span>
+<h2 class="font-headline-lg text-headline-lg text-white">Talent Across Every Discipline</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Football -->
+<div class="forest-card ghost-border rounded-xl p-lg flex flex-col items-center text-center space-y-md hover:translate-y-[-4px] transition-transform">
+<div class="w-16 h-16 flex items-center justify-center rounded-full bg-white/5 border border-white/10">
+<span class="material-symbols-outlined text-white text-3xl" data-icon="sports_soccer">sports_soccer</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-white">Football</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Strategic representation for elite club and national team professionals.</p>
+</div>
+<!-- Basketball -->
+<div class="forest-card ghost-border rounded-xl p-lg flex flex-col items-center text-center space-y-md hover:translate-y-[-4px] transition-transform">
+<div class="w-16 h-16 flex items-center justify-center rounded-full bg-white/5 border border-white/10">
+<span class="material-symbols-outlined text-white text-3xl" data-icon="sports_basketball">sports_basketball</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-white">Basketball</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Navigating career trajectories from collegiate to global professional leagues.</p>
+</div>
+<!-- Track & Field -->
+<div class="forest-card ghost-border rounded-xl p-lg flex flex-col items-center text-center space-y-md hover:translate-y-[-4px] transition-transform">
+<div class="w-16 h-16 flex items-center justify-center rounded-full bg-white/5 border border-white/10">
+<span class="material-symbols-outlined text-white text-3xl" data-icon="sprint">sprint</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-white">Track &amp; Field</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Specialized management for Olympic-caliber individual performance athletes.</p>
+</div>
+<!-- Combat Sports -->
+<div class="forest-card ghost-border rounded-xl p-lg flex flex-col items-center text-center space-y-md hover:translate-y-[-4px] transition-transform">
+<div class="w-16 h-16 flex items-center justify-center rounded-full bg-white/5 border border-white/10">
+<span class="material-symbols-outlined text-white text-3xl" data-icon="sports_mma">sports_mma</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-white">Combat Sports</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Institutional support for world-class athletes in boxing, MMA, and grappling.</p>
+</div>
+<!-- Motorsport -->
+<div class="forest-card ghost-border rounded-xl p-lg flex flex-col items-center text-center space-y-md hover:translate-y-[-4px] transition-transform">
+<div class="w-16 h-16 flex items-center justify-center rounded-full bg-white/5 border border-white/10">
+<span class="material-symbols-outlined text-white text-3xl" data-icon="sports_motorsports">sports_motorsports</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-white">Motorsport</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">High-performance branding and commercial management for racing talent.</p>
+</div>
+<!-- Esports -->
+<div class="forest-card ghost-border rounded-xl p-lg flex flex-col items-center text-center space-y-md hover:translate-y-[-4px] transition-transform">
+<div class="w-16 h-16 flex items-center justify-center rounded-full bg-white/5 border border-white/10">
+<span class="material-symbols-outlined text-white text-3xl" data-icon="sports_esports">sports_esports</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-white">Esports</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Corporate-level management for the next generation of digital athletes.</p>
+</div>
+</div>
+</section>
+<!-- Athlete Spotlight -->
+<section class="py-xl max-w-7xl mx-auto px-margin">
+<div class="relative bg-primary-container/20 ghost-border rounded-xl overflow-hidden flex flex-col md:flex-row items-center">
+<div class="p-lg md:p-xl md:w-3/5 space-y-md z-10">
+<div class="flex items-center gap-base">
+<span class="bg-primary/10 border border-primary/20 text-primary px-base py-xs rounded font-label-md text-label-md">ATHLETE SPOTLIGHT</span>
+</div>
+<h2 class="font-display-md text-display-md text-white">Marcus Valerius</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+                        Redefining midfield dominance with a career spanning three continental championships. Marcus represents the pinnacle of HEVY SPORTS' commitment to tactical excellence and brand longevity.
+                    </p>
+<a href="mailto:hello@sports.hevyglobal.com" class="bg-primary-container text-primary border border-primary/30 px-lg py-md rounded-lg font-label-lg text-label-lg hover:bg-primary-container/40 transition-all inline-block">
+                        View Profile
+                    </a>
+</div>
+<div class="md:w-2/5 h-96 md:h-full relative overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-r from-[#111412] to-transparent md:bg-gradient-to-l z-10"></div>
+<img class="w-full h-full object-cover" data-alt="A cinematic side-profile of a professional football player in a dark kit, looking intensely focused. Sharp key lighting highlights the texture of the jersey and the athlete's facial features against a dark, foggy background with subtle deep forest green shadows." src="assets/images/a-cinematic-side-profile-of.jpg"/>
+</div>
+</div>
+</section>
+<!-- Stats -->
+<section class="bg-surface-container-lowest border-y border-white/5 py-lg">
+<div class="max-w-7xl mx-auto px-margin">
+<div class="grid grid-cols-2 md:grid-cols-4 gap-gutter text-center">
+<div class="space-y-base">
+<p class="font-display-md text-display-md text-white">150+</p>
+<p class="font-label-lg text-label-lg text-primary tracking-widest uppercase">Athletes</p>
+</div>
+<div class="space-y-base">
+<p class="font-display-md text-display-md text-white">$2.4B</p>
+<p class="font-label-lg text-label-lg text-primary tracking-widest uppercase">Negotiated</p>
+</div>
+<div class="space-y-base">
+<p class="font-display-md text-display-md text-white">32</p>
+<p class="font-label-lg text-label-lg text-primary tracking-widest uppercase">Countries</p>
+</div>
+<div class="space-y-base">
+<p class="font-display-md text-display-md text-white">15</p>
+<p class="font-label-lg text-label-lg text-primary tracking-widest uppercase">Years Exp</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Newsroom -->
+<section id="news" class="py-xl max-w-7xl mx-auto px-margin">
+<div class="flex justify-between items-end mb-lg">
+<div class="space-y-xs">
+<span class="text-primary font-label-lg text-label-lg tracking-[0.2em] uppercase">Intelligence</span>
+<h2 class="font-headline-lg text-headline-lg text-white">Latest From Hevy Sports</h2>
+</div>
+<a class="text-on-surface-variant font-label-lg text-label-lg hover:text-primary transition-colors flex items-center gap-xs" href="#news">
+                    All News <span class="material-symbols-outlined text-base">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- News Card 1 -->
+<div class="group cursor-pointer">
+<div class="h-64 rounded-xl overflow-hidden mb-md ghost-border">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A professional sports business meeting in a high-rise glass boardroom overlooking a city skyline at dusk. Executives are focused on a presentation with data visualizations, captured in a cold, noir aesthetic with deep green office accents." src="assets/images/a-professional-sports-business.jpg"/>
+</div>
+<div class="space-y-base">
+<span class="text-primary bg-primary/10 px-base py-xs rounded font-label-md text-label-md">CORPORATE</span>
+<h3 class="font-headline-md text-headline-md text-white leading-tight group-hover:text-primary transition-colors">HEVY SPORTS Expands European Division with London Hub</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Strategic expansion into key European markets to better serve our growing roster of international talent.</p>
+</div>
+</div>
+<!-- News Card 2 -->
+<div class="group cursor-pointer">
+<div class="h-64 rounded-xl overflow-hidden mb-md ghost-border">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Action shot of a basketball player signing a contract at a sleek black desk. The lighting is focused on the document and the high-end pen, with dark atmospheric shadows and a professional, institutional mood." src="assets/images/action-shot-of-a.jpg"/>
+</div>
+<div class="space-y-base">
+<span class="text-primary bg-primary/10 px-base py-xs rounded font-label-md text-label-md">TALENT</span>
+<h3 class="font-headline-md text-headline-md text-white leading-tight group-hover:text-primary transition-colors">Draft Selection: 8 HEVY Athletes Picked in Round 1</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Highlighting the successful transition of our newest class from collegiate ranks to the professional stage.</p>
+</div>
+</div>
+<!-- News Card 3 -->
+<div class="group cursor-pointer">
+<div class="h-64 rounded-xl overflow-hidden mb-md ghost-border">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A tech-focused shot of an athlete wearing advanced performance-tracking sensors in a dark gym environment. Neon green data streams are subtly integrated into the background, signifying the data-driven approach of the agency." src="assets/images/a-tech-focused-shot-of.jpg"/>
+</div>
+<div class="space-y-base">
+<span class="text-primary bg-primary/10 px-base py-xs rounded font-label-md text-label-md">PERFORMANCE</span>
+<h3 class="font-headline-md text-headline-md text-white leading-tight group-hover:text-primary transition-colors">The Future of Data-Driven Representation</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">How we leverage proprietary biomechanical data to maximize contract value and athlete longevity.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Mission/Global Section -->
+<section class="py-xl bg-surface-container-low">
+<div class="max-w-7xl mx-auto px-margin grid grid-cols-1 md:grid-cols-2 gap-xl items-center">
+<div class="space-y-md">
+<span class="text-primary font-label-lg text-label-lg tracking-[0.2em] uppercase">The Network</span>
+<h2 class="font-headline-lg text-headline-lg text-white">Part of Hevy Global</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+                        HEVY SPORTS is a cornerstone of the Hevy Global ecosystem, an institutional powerhouse dedicated to the management and development of high-performance human capital. By integrating sports management with global logistics, financial strategy, and media production, we provide our athletes with an infrastructure that extends far beyond the field of play.
+                    </p>
+<div class="pt-base">
+<span class="font-headline-md text-headline-md font-bold text-white tracking-tighter">HEVY GLOBAL</span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-sm">
+<div class="aspect-square rounded-lg overflow-hidden ghost-border relative">
+<div class="absolute inset-0 bg-primary-container/40 z-10"></div>
+<img class="w-full h-full object-cover" data-alt="A wide shot of a futuristic stage at a global conference, bathed in deep green light, showcasing corporate scale and high-end event production." src="assets/images/a-wide-shot-of.jpg"/>
+</div>
+<div class="aspect-square rounded-lg overflow-hidden ghost-border relative mt-md">
+<div class="absolute inset-0 bg-primary-container/40 z-10"></div>
+<img class="w-full h-full object-cover" data-alt="A professional athlete in a dark studio setting, posing for a high-fashion commercial shoot, emphasizing the branding and lifestyle management aspects of the agency." src="assets/images/a-professional-athlete-in.jpg"/>
+</div>
+<div class="aspect-square rounded-lg overflow-hidden ghost-border relative -mt-md">
+<div class="absolute inset-0 bg-primary-container/40 z-10"></div>
+<img class="w-full h-full object-cover" data-alt="Inside a high-tech media studio with professional cameras and lighting, representing the agency's media production capabilities for its talent." src="assets/images/inside-a-high-tech-media.jpg"/>
+</div>
+<div class="aspect-square rounded-lg overflow-hidden ghost-border relative">
+<div class="absolute inset-0 bg-primary-container/40 z-10"></div>
+<img class="w-full h-full object-cover" data-alt="A strategic conference room setting with global maps on large digital screens, highlighting the international reach and institutional nature of the holding company." src="assets/images/a-strategic-conference-room.jpg"/>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Band -->
+<section class="bg-primary-container py-xl">
+<div class="max-w-7xl mx-auto px-margin text-center space-y-lg">
+<h2 class="font-display-md text-display-md text-white">Ready to Elevate Your Athletic Career?</h2>
+<a href="mailto:hello@sports.hevyglobal.com" class="bg-white text-surface px-xl py-md rounded-lg font-label-lg text-label-lg hover:bg-on-surface-variant transition-colors active:scale-95 shadow-xl inline-block">
+                    Get in Touch
+                </a>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest dark:bg-surface-container-lowest border-t border-on-surface/10">
+<div class="w-full px-margin py-lg grid grid-cols-2 md:grid-cols-6 gap-gutter max-w-7xl mx-auto">
+<div class="col-span-2 space-y-md">
+<span class="font-headline-sm text-headline-sm font-bold text-on-surface dark:text-on-surface">HEVY SPORTS</span>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xs">
+                    Premier athlete management and representation for the global elite.
+                </p>
+<div class="flex gap-md">
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer hover:text-white" data-icon="share">share</span>
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer hover:text-white" data-icon="language">language</span>
+</div>
+</div>
+<div class="flex flex-col gap-base">
+<span class="font-label-lg text-label-lg text-white mb-xs">Navigation</span>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-white transition-colors duration-200 font-label-md text-label-md" href="#roster">Roster</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-white transition-colors duration-200 font-label-md text-label-md" href="#roster">Services</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-white transition-colors duration-200 font-label-md text-label-md" href="#news">News</a>
+</div>
+<div class="flex flex-col gap-base">
+<span class="font-label-lg text-label-lg text-white mb-xs">Talent</span>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-white transition-colors duration-200 font-label-md text-label-md" href="mailto:booking@sports.hevyglobal.com">Book Talent</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-white transition-colors duration-200 font-label-md text-label-md" href="mailto:hello@sports.hevyglobal.com">Inquiry</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-white transition-colors duration-200 font-label-md text-label-md" href="mailto:hello@sports.hevyglobal.com">Join Us</a>
+</div>
+<div class="flex flex-col gap-base">
+<span class="font-label-lg text-label-lg text-white mb-xs">Legal</span>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-white transition-colors duration-200 font-label-md text-label-md" href="#">Privacy</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-white transition-colors duration-200 font-label-md text-label-md" href="#">Terms</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-white transition-colors duration-200 font-label-md text-label-md" href="#">Ethics</a>
+</div>
+<div class="flex flex-col gap-base">
+<span class="font-label-lg text-label-lg text-white mb-xs">Hevy Global</span>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-white transition-colors duration-200 font-label-md text-label-md" href="https://hevyglobal.com">Global</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-white transition-colors duration-200 font-label-md text-label-md" href="https://live.hevyglobal.com">Live</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-white transition-colors duration-200 font-label-md text-label-md" href="https://sounds.hevyglobal.com">Sounds</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-white transition-colors duration-200 font-label-md text-label-md" href="https://hub.hevyglobal.com">Hub</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-white transition-colors duration-200 font-label-md text-label-md" href="https://conference.hevyglobal.com">Conference</a>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-margin py-md border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-md">
+<span class="font-body-md text-body-md text-on-surface-variant opacity-60">© 2026 Hevy Sports. Part of Hevy Global.</span>
+<div class="flex gap-md items-center">
+<span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+<span class="font-label-md text-label-md text-on-surface-variant">Institutional Status: Active</span>
+</div>
+</div>
+</footer>
+<script>
+        // Simple micro-interaction for cards
+        document.querySelectorAll('.forest-card').forEach(card => {
+            card.addEventListener('mouseenter', () => {
+                card.style.transform = 'translateY(-4px)';
+            });
+            card.addEventListener('mouseleave', () => {
+                card.style.transform = 'translateY(0)';
+            });
+        });
+
+        // Mobile nav toggle
+        const navToggle = document.getElementById('mobile-nav-toggle');
+        const mobileNav = document.getElementById('mobile-nav');
+        if (navToggle && mobileNav) {
+            navToggle.addEventListener('click', () => {
+                const isOpen = mobileNav.classList.toggle('open');
+                navToggle.setAttribute('aria-expanded', isOpen);
+            });
+            mobileNav.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', () => mobileNav.classList.remove('open'));
+            });
+        }
+    </script>
+</body></html>
